@@ -1,0 +1,14 @@
+[
+  {
+    "date": "2026-04-29",
+    "temperature": 12.5,
+    "description": "Солнечно, слабый ветер",
+    "precipitation": false
+  },
+  {
+    "date": "2026-04-30",
+    "temperature": 8,
+    "description": "Пасмурно, небольшой дождь",
+    "precipitation": true
+  }
+]
